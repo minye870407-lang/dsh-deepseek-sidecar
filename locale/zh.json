@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "DeepSeek 侧车",
+    "description": "在会话旁打开网页版 DeepSeek Chat，并把分享的对话挑选后导入为 DSH 会话上下文。",
+    "detail": "./docs/DETAIL.zh.md"
+  }
+}

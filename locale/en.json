@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "DeepSeek sidecar",
+    "description": "Open web DeepSeek Chat beside the session and import a shared conversation as DSH session context.",
+    "detail": "./docs/DETAIL.md"
+  }
+}

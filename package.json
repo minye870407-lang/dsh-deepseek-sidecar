@@ -1,0 +1,63 @@
+{
+  "name": "@minye870407-lang/dsh-deepseek-sidecar",
+  "version": "1.0.0",
+  "description": "DeepSeek Chat sidecar for DeepSeek Harness: opens web DeepSeek Chat beside the session and imports share links as DSH session context.",
+  "type": "module",
+  "license": "MIT",
+  "author": "KoreEasy",
+  "keywords": [
+    "deepseek",
+    "harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "sidecar",
+    "chat",
+    "context-import"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/minye870407-lang/dsh-deepseek-sidecar.git"
+  },
+  "homepage": "https://github.com/minye870407-lang/dsh-deepseek-sidecar#readme",
+  "bugs": {
+    "url": "https://github.com/minye870407-lang/dsh-deepseek-sidecar/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "docs/DETAIL.md",
+    "docs/DETAIL.zh.md",
+    "docs/preview.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": ">=0.2.3"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "scripts": {
+    "check": "node --check index.js && node --check client.js"
+  }
+}

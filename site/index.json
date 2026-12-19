@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "title": { "en": "KoreEasy DSH plugins", "zh": "KoreEasy 插件" },
+  "description": {
+    "en": "Plugins maintained by KoreEasy for DeepSeek Harness.",
+    "zh": "KoreEasy 维护的 DeepSeek Harness 插件。"
+  },
+  "metadata": {
+    "categories": {
+      "session": { "title": { "en": "Sessions & Messages", "zh": "会话与消息" } },
+      "model": { "title": { "en": "Models & Providers", "zh": "模型与账号接入" } }
+    }
+  },
+  "plugins": [
+    {
+      "name": "@minye870407-lang/dsh-deepseek-sidecar",
+      "title": { "en": "DeepSeek sidecar", "zh": "DeepSeek 侧车" },
+      "description": {
+        "en": "Open web DeepSeek Chat beside the session and import a shared conversation as DSH session context.",
+        "zh": "在会话旁打开网页版 DeepSeek Chat，并把分享的对话挑选后导入为 DSH 会话上下文。"
+      },
+      "icon": "icons/dsh-deepseek-sidecar.svg",
+      "author": "KoreEasy",
+      "homepage": "https://github.com/minye870407-lang/dsh-deepseek-sidecar#readme",
+      "repository": {
+        "url": "https://github.com/minye870407-lang/dsh-deepseek-sidecar"
+      },
+      "metadata": {
+        "category": "session"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1797696000,
+          "source": { "type": "npm" },
+          "engines": { "dsh": ">=0.2.3" }
+        }
+      ]
+    }
+  ]
+}

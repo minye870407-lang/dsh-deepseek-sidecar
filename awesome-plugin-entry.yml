@@ -1,0 +1,39 @@
+# awesome-dsh-plugin 条目模板
+#
+# 放到 fork 的 data/plugins/<owner>-<name>.yml
+# 提交前请对照仓库中已收录的插件核对字段名，我无法联网读取真实样例。
+
+name: dsh-deepseek-sidecar
+owner: KoreEasy
+repo: dsh-deepseek-sidecar
+url: https://github.com/minye870407-lang/dsh-deepseek-sidecar
+npm: "@minye870407-lang/dsh-deepseek-sidecar"
+version: 1.0.0
+category:
+  - session
+description:
+  en: >-
+    Opens web DeepSeek Chat beside the session and imports a shared conversation
+    as DSH session context. DeepSeek's web app forbids embedding, so the panel
+    opens Chat in a new tab, then reads a pasted share link, splits it into
+    per-turn segments you can tick or edit, and creates a new DSH session with
+    the selected turns injected. Keeps the last 50 imported links with derived
+    titles and a reusable prompt template.
+  zh: >-
+    在会话旁打开网页版 DeepSeek Chat，并把分享的对话挑选后导入为 DSH 会话上下文。
+    DeepSeek 网页版禁止被内嵌，因此面板在新标签页打开 Chat；粘贴分享链接后读取整段对话，
+    按轮次拆分供勾选或编辑，再新建 DSH 会话并注入选中内容。记住最近 50 条导入链接
+    （自动生成可读标题）和一条可复用提示词模板。
+icon: https://raw.githubusercontent.com/minye870407-lang/dsh-deepseek-sidecar/main/icon.svg
+homepage: https://github.com/minye870407-lang/dsh-deepseek-sidecar#readme
+install: dsh plugin --profile web add @minye870407-lang/dsh-deepseek-sidecar
+capabilities:
+  - network
+  - fs-write
+  - fs-read
+keywords:
+  - deepseek
+  - sidecar
+  - chat
+  - context
+  - session
