@@ -16,7 +16,7 @@ DeepSeek 网页版禁止被 iframe 内嵌（`frame-ancestors none`），所以�
 ## 安装
 
 ```sh
-dsh plugin --profile web add @minye870407-lang/dsh-deepseek-sidecar
+dsh plugin --profile web add @koreeasy/dsh-deepseek-sidecar
 ```
 
 或从源码目录安装：

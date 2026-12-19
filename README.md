@@ -16,7 +16,7 @@ DeepSeek's web app refuses to be embedded in an iframe (`frame-ancestors none`),
 ## Install
 
 ```sh
-dsh plugin --profile web add @minye870407-lang/dsh-deepseek-sidecar
+dsh plugin --profile web add @koreeasy/dsh-deepseek-sidecar
 ```
 
 Or from a local checkout:

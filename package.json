@@ -1,5 +1,5 @@
 {
-  "name": "@minye870407-lang/dsh-deepseek-sidecar",
+  "name": "@koreeasy/dsh-deepseek-sidecar",
   "version": "1.0.0",
   "description": "DeepSeek Chat sidecar for DeepSeek Harness: opens web DeepSeek Chat beside the session and imports share links as DSH session context.",
   "type": "module",
@@ -17,11 +17,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/minye870407-lang/dsh-deepseek-sidecar.git"
+    "url": "git+https://github.com/minye870407-lang/KoreEasy.git"
   },
-  "homepage": "https://github.com/minye870407-lang/dsh-deepseek-sidecar#readme",
+  "homepage": "https://github.com/minye870407-lang/KoreEasy#readme",
   "bugs": {
-    "url": "https://github.com/minye870407-lang/dsh-deepseek-sidecar/issues"
+    "url": "https://github.com/minye870407-lang/KoreEasy/issues"
   },
   "exports": {
     ".": "./index.js",

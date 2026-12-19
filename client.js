@@ -1,5 +1,5 @@
 window.__ModuleLoader__.load({
-  id: '@minye870407-lang/dsh-deepseek-sidecar',
+  id: '@koreeasy/dsh-deepseek-sidecar',
   factory(require) {
     const React = require('react');
     const h = React.createElement;

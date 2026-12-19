@@ -1,4 +1,4 @@
 - insert:
     - id: dsh-deepseek-sidecar
-      name: '@minye870407-lang/dsh-deepseek-sidecar'
+      name: '@koreeasy/dsh-deepseek-sidecar'
       config: {}

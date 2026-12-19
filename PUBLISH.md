@@ -4,7 +4,7 @@
 
 ## 0. 前置：确认包名与仓库地址
 
-包名和仓库地址已在文件中写成 `@minye870407-lang/dsh-deepseek-sidecar` 与 `minye870407-lang/dsh-deepseek-sidecar`。若你的 GitHub 用户名或 npm scope 不同，需要同步修改：
+包名和仓库地址已在文件中写成 `@koreeasy/dsh-deepseek-sidecar` 与 `minye870407-lang/KoreEasy`。若你的 GitHub 用户名或 npm scope 不同，需要同步修改：
 
 | 文件 | 位置 |
 |---|---|
@@ -23,7 +23,7 @@ git init
 git add -A
 git commit -m "feat: initial release of dsh-deepseek-sidecar"
 git branch -M main
-git remote add origin https://github.com/minye870407-lang/dsh-deepseek-sidecar.git
+git remote add origin https://github.com/minye870407-lang/KoreEasy.git
 git push -u origin main
 ```
 
@@ -53,7 +53,7 @@ site/
 
 发布后把索引 URL 填进 DSH：**插件 → 发现 → 添加索引源**。
 
-> 索引已通过 DSH 官方校验器 `@deepseek-ai/dsh-plugin-market-index` 验证，安装 spec 解析为 `@minye870407-lang/dsh-deepseek-sidecar@1.0.0`。
+> 索引已通过 DSH 官方校验器 `@deepseek-ai/dsh-plugin-market-index` 验证，安装 spec 解析为 `@koreeasy/dsh-deepseek-sidecar@1.0.0`。
 
 ## 4. 提交到 awesome-dsh-plugin 主市场
 
@@ -76,7 +76,7 @@ site/
 装好之后：
 
 ```sh
-dsh plugin --profile web add @minye870407-lang/dsh-deepseek-sidecar
+dsh plugin --profile web add @koreeasy/dsh-deepseek-sidecar
 ```
 
 重启 DSH Web，会话工具栏应出现 **DeepSeek** 入口。粘贴一个分享链接，能读出对话并成功新建会话，即通过。

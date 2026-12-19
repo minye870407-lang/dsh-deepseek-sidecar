@@ -13,7 +13,7 @@
   },
   "plugins": [
     {
-      "name": "@minye870407-lang/dsh-deepseek-sidecar",
+      "name": "@koreeasy/dsh-deepseek-sidecar",
       "title": { "en": "DeepSeek sidecar", "zh": "DeepSeek 侧车" },
       "description": {
         "en": "Open web DeepSeek Chat beside the session and import a shared conversation as DSH session context.",
@@ -21,9 +21,9 @@
       },
       "icon": "icons/dsh-deepseek-sidecar.svg",
       "author": "KoreEasy",
-      "homepage": "https://github.com/minye870407-lang/dsh-deepseek-sidecar#readme",
+      "homepage": "https://github.com/minye870407-lang/KoreEasy#readme",
       "repository": {
-        "url": "https://github.com/minye870407-lang/dsh-deepseek-sidecar"
+        "url": "https://github.com/minye870407-lang/KoreEasy"
       },
       "metadata": {
         "category": "session"
