@@ -1,6 +1,6 @@
 {
   "name": "@koreeasy/dsh-deepseek-sidecar",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "DeepSeek Chat sidecar for DeepSeek Harness: opens web DeepSeek Chat beside the session and imports share links as DSH session context.",
   "type": "module",
   "license": "MIT",
