@@ -4,7 +4,7 @@
 
 ## 0. 前置：确认包名与仓库地址
 
-包名和仓库地址已在文件中写成 `@koreeasy/dsh-deepseek-sidecar` 与 `minye870407-lang/KoreEasy`。若你的 GitHub 用户名或 npm scope 不同，需要同步修改：
+包名和仓库地址已在文件中写成 `@koreeasy/dsh-deepseek-sidecar` 与 `minye870407-lang/dsh-deepseek-sidecar`。若你的 GitHub 用户名或 npm scope 不同，需要同步修改：
 
 | 文件 | 位置 |
 |---|---|
@@ -23,7 +23,7 @@ git init
 git add -A
 git commit -m "feat: initial release of dsh-deepseek-sidecar"
 git branch -M main
-git remote add origin https://github.com/minye870407-lang/KoreEasy.git
+git remote add origin https://github.com/minye870407-lang/dsh-deepseek-sidecar.git
 git push -u origin main
 ```
 

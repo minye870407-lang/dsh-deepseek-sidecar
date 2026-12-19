@@ -17,11 +17,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/minye870407-lang/KoreEasy.git"
+    "url": "git+https://github.com/minye870407-lang/dsh-deepseek-sidecar.git"
   },
-  "homepage": "https://github.com/minye870407-lang/KoreEasy#readme",
+  "homepage": "https://github.com/minye870407-lang/dsh-deepseek-sidecar#readme",
   "bugs": {
-    "url": "https://github.com/minye870407-lang/KoreEasy/issues"
+    "url": "https://github.com/minye870407-lang/dsh-deepseek-sidecar/issues"
   },
   "exports": {
     ".": "./index.js",
